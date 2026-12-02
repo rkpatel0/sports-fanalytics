@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fanalytics — fantasy football analytics</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#/pulse"><span class="brand-mark">F</span>Fanalytics</a>
+  <nav id="nav"></nav>
+  <div class="controls">
+    <label>Season <select id="season"></select></label>
+    <label>Scoring <select id="preset"></select></label>
+    <button id="theme" type="button" title="Switch light / dark">Theme</button>
+  </div>
+</header>
+<main id="app"><p class="muted pad">Loading NFL data…</p></main>
+<footer class="foot">
+  Data: <a href="https://github.com/nflverse/nflverse-data">nflverse</a> weekly player stats and schedules,
+  <a href="https://github.com/dynastyprocess/data">dynastyprocess</a> player ids. Team defences are not scored; kicker misses are not split by distance.
+</footer>
+<div id="tip" role="tooltip" hidden></div>
+<script src="js/data.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/views.js"></script>
+</body>
+</html>
